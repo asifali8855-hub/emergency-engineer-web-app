@@ -37,8 +37,18 @@ downloading external assets.
 
 The supplied EEE logo is displayed from `assets/eee-logo.png`. Replace that PNG
 to use a different logo. Authentication, database-backed content, file management,
-and GitHub publishing are not implemented yet.
+and in-app publishing to GitHub are not implemented yet.
 
 The virtual environment is local to this computer and is excluded from Git.
 When deploying, install dependencies from `requirements.txt` in the hosting
 environment instead of uploading `.venv`.
+
+## Deploy with Streamlit Community Cloud
+
+1. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) using GitHub.
+2. Create an app from `asifali8855-hub/emergency-engineer-web-app`.
+3. Select the `main` branch and `app.py` as the app entry point, then deploy.
+
+The service installs the dependencies listed in `requirements.txt`. Keep API
+keys and other private values in the deployment platform's secrets settings,
+not in the repository.
