@@ -31,13 +31,22 @@ Streamlit prints a local URL in the terminal, usually
 
 The current page provides a Streamlit entry point, dark engineering theme,
 responsive landing page, searchable learning disciplines, suggested learning
-paths, and a lightweight animated EEE emblem. The emblem uses CSS 3D effects
+paths, read-only emergency-preparation guidance, and a lightweight animated EEE
+emblem. The search field only filters what is displayed; the app has no admin
+panel, content editor, or user content storage. The emblem uses CSS 3D effects
 rather than WebGL, so it avoids an extra graphics dependency and works without
 downloading external assets.
 
 The supplied EEE logo is displayed from `assets/eee-logo.png`. Replace that PNG
-to use a different logo. Authentication, database-backed content, file management,
-and in-app publishing to GitHub are not implemented yet.
+to use a different logo.
+
+## Updating site content
+
+Make site content and layout changes in `app.py` using VS Code, or edit the
+repository files on GitHub with an account that has write access. Update the
+logo by replacing `assets/eee-logo.png`. Review and test changes before
+committing them; the deployed site does not provide editing or publishing
+controls.
 
 The virtual environment is local to this computer and is excluded from Git.
 When deploying, install dependencies from `requirements.txt` in the hosting

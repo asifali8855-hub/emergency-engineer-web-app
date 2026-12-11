@@ -529,15 +529,19 @@ for column, (title, description) in zip(path_columns, learning_paths):
             unsafe_allow_html=True,
         )
 
-with st.expander("Personal emergency preparation checklist"):
-    st.checkbox("Know local emergency numbers", key="check_emergency_numbers")
-    st.checkbox("Keep an emergency contact card", key="check_contact_card")
-    st.checkbox("Prepare a basic household kit", key="check_household_kit")
-    st.checkbox("Review evacuation routes", key="check_evacuation")
-    st.caption(
-        "Checklist items are general readiness prompts, not a substitute for "
-        "official local guidance."
-    )
+st.markdown(
+    """
+    <div class="path-card">
+        <strong>Personal emergency preparation</strong>
+        <span>
+            Know local emergency numbers, keep an emergency contact card,
+            prepare a basic household kit, and review evacuation routes.
+            Follow official local guidance.
+        </span>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
 st.markdown(
     f"""
